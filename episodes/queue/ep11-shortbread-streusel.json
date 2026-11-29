@@ -1,0 +1,116 @@
+{
+ "title": "Shortbread vs streusel",
+ "series": "Butter bakes",
+ "episode": 11,
+ "handle": "@foodsthatmove",
+ "bpm": 77,
+ "base": "flour",
+ "hook": "Flour, butter, sugar. *Move two numbers*.",
+ "hook_beats": 5,
+ "cover_text": "Flour, butter, sugar. *Two ratios*, two bakes",
+ "ingredients": [
+  "flour",
+  "butter",
+  "sugar"
+ ],
+ "dishes": [
+  {
+   "name": "Shortbread",
+   "beats": 12,
+   "tag": "sandy & tender",
+   "illustration": "cookie",
+   "tint": "FFEBAD",
+   "look": {
+    "color": "EBC27C",
+    "chips": false
+   },
+   "science": "fat_coating",
+   "science_label": "BUTTER COATS FLOUR",
+   "grams": {
+    "flour": 100,
+    "butter": 67,
+    "sugar": 33
+   },
+   "ratio": [
+    [
+     "flour",
+     "3"
+    ],
+    [
+     "butter",
+     "2"
+    ],
+    [
+     "sugar",
+     "1"
+    ]
+   ],
+   "ratio_short": "3 : 2 : 1",
+   "text": "Lots of butter coats the flour, so *no gluten forms*: it bakes sandy and tender."
+  },
+  {
+   "name": "Streusel",
+   "beats": 8,
+   "tag": "crisp & crumbly",
+   "illustration": "cupcake",
+   "tint": "F3D9C9",
+   "look": {
+    "style": "muffin",
+    "top": "D9A35A",
+    "liner": "F2B8A0"
+   },
+   "science": "fat_coating",
+   "science_label": "BUTTER CLUMPS CRUMBS",
+   "grams": {
+    "flour": 100,
+    "butter": 50,
+    "sugar": 50
+   },
+   "ratio": [
+    [
+     "flour",
+     "2"
+    ],
+    [
+     "butter",
+     "1"
+    ],
+    [
+     "sugar",
+     "1"
+    ]
+   ],
+   "ratio_short": "2 : 1 : 1",
+   "text": "Less butter, *more sugar*: it won't press into a dough, it rubs into crisp crumbs."
+  }
+ ],
+ "sheet_beats": 10,
+ "sheet_title": "Flour first",
+ "sheet_text": "3 : 2 : 1 *presses into shortbread*. 2 : 1 : 1 crumbles on top.",
+ "outro_beats": 6,
+ "music": [
+  [
+   "Fmaj7",
+   12
+  ],
+  [
+   "Dm7",
+   8
+  ],
+  [
+   "Bbmaj7",
+   10
+  ],
+  [
+   "C7",
+   6
+  ]
+ ],
+ "sources": [
+  "https://bakeschool.com/a-tale-of-two-shortbread-recipes-and-why-ratios-matter/ (shortbread: 1 part sugar, 2 parts butter, 3 parts flour by weight; 230 g butter, 115 g sugar, 345 g flour)",
+  "https://www.tastingtable.com/2301700/hands-down-best-shortbread-cookies-3-2-1-rule/ (shortbread: 3 parts flour, 2 parts butter, 1 part sugar by weight; 300/200/100 g)",
+  "https://uglyducklingbakery.com/baking-ratios (shortbread 1-2-3: sugar 1, butter 2, flour 3, by weight)",
+  "https://www.bakinglikeachef.com/streusel-topping-recipe/ (streusel 2:1:1 flour:sugar:butter by weight)",
+  "https://pastrychefonline.com/streusel/ (streusel: equal parts butter and sugar and twice as much flour; 56 g butter, 56 g sugar, 112 g flour)"
+ ]
+}

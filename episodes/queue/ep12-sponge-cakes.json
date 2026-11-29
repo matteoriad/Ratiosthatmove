@@ -1,0 +1,121 @@
+{
+ "title": "Two sponge cakes",
+ "series": "Egg foams",
+ "episode": 12,
+ "handle": "@foodsthatmove",
+ "bpm": 76,
+ "base": "sugar",
+ "hook": "Two sponge cakes. *Keep the yolks*, or don't.",
+ "hook_beats": 5,
+ "cover_text": "Two foam cakes: *whole eggs or just whites*",
+ "ingredients": [
+  "egg",
+  "white",
+  "sugar",
+  "flour"
+ ],
+ "dishes": [
+  {
+   "name": "Génoise",
+   "beats": 12,
+   "tag": "light & springy",
+   "illustration": "cake",
+   "tint": "FFEBAD",
+   "look": {
+    "sponge": "F3CF8E",
+    "filling": "FFF4DE",
+    "glaze": "FFF6E4",
+    "drip": false
+   },
+   "science": "foam",
+   "science_label": "WHIPPED EGGS HOLD AIR",
+   "grams": {
+    "egg": 167,
+    "sugar": 100,
+    "flour": 100
+   },
+   "ratio": [
+    [
+     "egg",
+     "5"
+    ],
+    [
+     "sugar",
+     "3"
+    ],
+    [
+     "flour",
+     "3"
+    ]
+   ],
+   "ratio_short": "5 : 3 : 3",
+   "text": "*Whole eggs* whipped with sugar hold the air. No butter, no baking powder."
+  },
+  {
+   "name": "Angel food",
+   "beats": 8,
+   "tag": "white & airy",
+   "illustration": "cake",
+   "tint": "D3EAFF",
+   "look": {
+    "sponge": "FFF8EC",
+    "filling": "F7C9D3",
+    "glaze": "FFFFFF",
+    "drip": false
+   },
+   "science": "foam",
+   "science_label": "NO YOLK, NO FAT",
+   "grams": {
+    "white": 100,
+    "sugar": 100,
+    "flour": 33
+   },
+   "ratio": [
+    [
+     "white",
+     "3"
+    ],
+    [
+     "sugar",
+     "3"
+    ],
+    [
+     "flour",
+     "1"
+    ]
+   ],
+   "ratio_short": "3 : 3 : 1",
+   "text": "*Whites only*, more sugar, far less flour: snow-white and feather-light."
+  }
+ ],
+ "sheet_beats": 10,
+ "sheet_title": "Foam cakes",
+ "sheet_text": "Whole eggs give *génoise*. Whites only give angel food.",
+ "outro_beats": 6,
+ "music": [
+  [
+   "Bm7",
+   12
+  ],
+  [
+   "Gmaj7",
+   8
+  ],
+  [
+   "Em7",
+   10
+  ],
+  [
+   "F#7",
+   6
+  ]
+ ],
+ "sources": [
+  "https://www.meilleurduchef.com/fr/recette/genoise.html (génoise: 4 eggs, 120 g sugar, 120 g flour, i.e. 30 g sugar and 30 g flour per ~50 g egg = 5:3:3)",
+  "https://patissland.fr/de/blogs/blog-de-recettes-patissland/recette-de-la-genoise-classique (génoise: 300 g eggs, 180 g sugar, 180 g flour = 5:3:3)",
+  "https://cuisinedaubery.com/recipe/recette-de-la-genoise (génoise: 200 g eggs, 125 g sugar, 100 g flour + 25 g starch)",
+  "https://preppykitchen.com/angel-food-cake/ (angel food: 355 g whites, 350 g sugar, 112 g cake flour ≈ 3:3:1)",
+  "https://www.americastestkitchen.com/recipes/4823-angel-food-cake (angel food: 12 large whites ≈ 360 g, 347 g sugar, 128 g cake flour ≈ 3:3:1)",
+  "https://joyofbaking.com/AngelFoodCake.html (angel food: about 360 g whites, 300 g sugar, 120 g cake flour)"
+ ]
+}

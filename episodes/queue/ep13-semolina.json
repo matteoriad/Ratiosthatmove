@@ -1,0 +1,107 @@
+{
+ "title": "Milk and semolina",
+ "series": "Starch",
+ "episode": 13,
+ "handle": "@foodsthatmove",
+ "bpm": 76,
+ "base": "milk",
+ "hook": "Milk and semolina. *Spoon it or slice it*.",
+ "hook_beats": 5,
+ "cover_text": "Milk and semolina: *10 : 1 or 4 : 1*",
+ "ingredients": [
+  "milk",
+  "semolina"
+ ],
+ "dishes": [
+  {
+   "name": "Semolina pudding",
+   "beats": 12,
+   "tag": "soft & creamy",
+   "illustration": "bowl",
+   "tint": "FFE3C2",
+   "look": {
+    "fill": "FFF4DE",
+    "garnish": "swirl",
+    "steam": true
+   },
+   "science": "starch_gel",
+   "science_label": "STARCH SWELLS",
+   "grams": {
+    "milk": 100,
+    "semolina": 10
+   },
+   "ratio": [
+    [
+     "milk",
+     "10"
+    ],
+    [
+     "semolina",
+     "1"
+    ]
+   ],
+   "ratio_short": "10 : 1",
+   "text": "About *100 g per litre*: the starch swells but stays loose, a spoonable porridge."
+  },
+  {
+   "name": "Roman gnocchi",
+   "beats": 8,
+   "tag": "set & sliceable",
+   "illustration": "pie",
+   "tint": "FFEBAD",
+   "look": {
+    "crust": "EBC06A",
+    "filling": "F2CF6A",
+    "lattice": false
+   },
+   "science": "starch_gel",
+   "science_label": "MORE STARCH → IT SETS",
+   "grams": {
+    "milk": 100,
+    "semolina": 25
+   },
+   "ratio": [
+    [
+     "milk",
+     "4"
+    ],
+    [
+     "semolina",
+     "1"
+    ]
+   ],
+   "ratio_short": "4 : 1",
+   "text": "*2.5× the semolina*: it sets firm as it cools, so you cut discs and bake them."
+  }
+ ],
+ "sheet_beats": 10,
+ "sheet_title": "Milk : semolina",
+ "sheet_text": "10 : 1 *you spoon*. 4 : 1 sets firm enough to slice.",
+ "outro_beats": 6,
+ "music": [
+  [
+   "Abmaj7",
+   12
+  ],
+  [
+   "Fm7",
+   8
+  ],
+  [
+   "Dbmaj7",
+   10
+  ],
+  [
+   "Eb7",
+   6
+  ]
+ ],
+ "sources": [
+  "https://www.lecker.de/griessbrei-kochen-omas-grundrezept-84262.html (Grießbrei: 1 l milk, 100 g semolina, 'im Verhältnis von 1:10')",
+  "https://www.kitchenstories.com/en/recipes/semolina-pudding-3ebd (semolina pudding: ⅔ l milk, 60 g semolina ≈ 11:1)",
+  "https://de.wikibooks.org/wiki/Kochbuch/_Grie%C3%9Fbrei (Grießbrei: 1 l milk, 125 g semolina)",
+  "https://www.dissapore.com/ricette/gnocchi-alla-romana-ricetta-originale/ (gnocchi alla romana: 1 l whole milk, 250 g semolina)",
+  "https://blog.giallozafferano.it/lacucinadiloredana/gnocchi-alla-romana/ (gnocchi alla romana: 1 l milk, 250 g semolina)",
+  "https://kingarthurbaking.com/recipes/gnocchi-alla-romana-semolina-gnocchi-gratin-recipe (681 g milk + 227 g water to 204 g semolina ≈ 4.5:1)"
+ ]
+}
