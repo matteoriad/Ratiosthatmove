@@ -1,0 +1,38 @@
+{
+ "title": "Granita vs sorbet",
+ "series": "Frozen",
+ "episode": 14,
+ "handle": "@foodsthatmove",
+ "bpm": 76,
+ "base": "juice",
+ "hook": "Same fruit juice. *More sugar*, softer ice.",
+ "hook_beats": 5,
+ "cover_text": "Juice and sugar: *flaky or scoopable*",
+ "ingredients": ["juice", "sugar"],
+ "dishes": [
+  {"name": "Granita", "beats": 12, "tag": "icy & flaky",
+   "illustration": "glass", "tint": "FFEBAD",
+   "look": {"shape": "tumbler", "garnish": "lemon", "fill": "FFF1A8"},
+   "science": "sugar", "science_label": "LITTLE SUGAR → BIG ICE",
+   "grams": {"juice": 100, "sugar": 16.7},
+   "ratio": [["juice", "6"], ["sugar", "1"]], "ratio_short": "6 : 1",
+   "text": "About *14% sugar*: the water freezes into big crystals you scrape with a fork."},
+  {"name": "Sorbet", "beats": 8, "tag": "smooth & scoopable",
+   "illustration": "bowl", "tint": "FFD9E2",
+   "look": {"fill": "F59AB5", "band": "F06E96", "garnish": "none", "steam": false},
+   "science": "sugar", "science_label": "SUGAR → SMALL ICE",
+   "grams": {"juice": 100, "sugar": 33.3},
+   "ratio": [["juice", "3"], ["sugar", "1"]], "ratio_short": "3 : 1",
+   "text": "*Twice the sugar*: it lowers the freezing point, so the ice stays fine and soft."}
+ ],
+ "sheet_beats": 10,
+ "sheet_title": "Juice : sugar",
+ "sheet_text": "6 : 1 you *scrape*. 3 : 1 you churn and scoop.",
+ "outro_beats": 6,
+ "music": [["Ebmaj7", 12], ["Cm7", 8], ["Abmaj7", 10], ["Bb7", 6]],
+ "sources": [
+  "https://www.seriouseats.com/the-science-of-the-best-sorbet (via https://www.yahoo.com/lifestyle/science-best-sorbet-073000749.html: 20–30% sugar by weight gives a scoopable sorbet; 4 cups purée : 1 cup sugar ≈ 22%; too little sugar is icy)",
+  "https://www.americastestkitchen.com/articles/7410-granita-is-the-easiest-frozen-dessert (granita: 1 lb berries : 1 cup water : ½ cup sugar ≈ 13% added sugar; sorbet has less liquid and more sugar; sugar depresses the freezing point → fewer, smaller ice crystals)",
+  "https://app.ckbk.com/reference/fund23911c43s001ss002e002/granite (granita should read 13–17° Brix; lower sugar than a sorbetto)"
+ ]
+}
